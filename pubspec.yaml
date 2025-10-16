@@ -1,0 +1,47 @@
+name: mascotas_perdidas
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0' # Usar un rango es una mejor práctica
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Iconos de estilo iOS
+  cupertino_icons: ^1.0.8
+
+  # ---- Dependencias del Proyecto ----
+  # Para Supabase (Backend)
+  supabase_flutter: ^2.5.3
+
+  # Para manejo de estado y navegación
+  get: ^4.6.6
+
+  # Para seleccionar imágenes de la galería/cámara
+  image_picker: ^1.1.2
+
+  # Para mostrar y cachear imágenes de internet eficientemente
+  cached_network_image: ^3.3.1
+
+  # Para manejar variables de entorno (claves de Supabase)
+  flutter_dotenv: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Lints recomendados para un buen código
+  flutter_lints: ^4.0.0
+
+# La siguiente sección es específica para Flutter.
+flutter:
+  # La siguiente línea asegura que la fuente Material Icons esté incluida.
+  uses-material-design: true
+
+  # Para añadir assets a tu aplicación, añade una sección de assets así:
+  assets:
+    - .env
